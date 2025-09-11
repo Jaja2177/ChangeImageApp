@@ -128,14 +128,72 @@
                                 </attributedString>
                                 <nil key="highlightedColor"/>
                             </label>
-                            <segmentedControl opaque="NO" contentMode="scaleToFill" fixedFrame="YES" contentHorizontalAlignment="left" contentVerticalAlignment="top" segmentControlStyle="plain" selectedSegmentIndex="0" translatesAutoresizingMaskIntoConstraints="NO" id="Pd1-4O-2Dd">
-                                <rect key="frame" x="131" y="411" width="131" height="31"/>
+                            <segmentedControl opaque="NO" contentMode="scaleToFill" fixedFrame="YES" contentHorizontalAlignment="left" contentVerticalAlignment="top" segmentControlStyle="plain" selectedSegmentIndex="1" translatesAutoresizingMaskIntoConstraints="NO" id="Pd1-4O-2Dd">
+                                <rect key="frame" x="89" y="392" width="214" height="32"/>
                                 <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
                                 <segments>
-                                    <segment title="First"/>
-                                    <segment title="Second"/>
+                                    <segment title="Noodles"/>
+                                    <segment title="Desserts"/>
+                                    <segment title="Drinks"/>
                                 </segments>
+                                <connections>
+                                    <action selector="ChangeMenuSegmented:" destination="BYZ-38-t0r" eventType="valueChanged" id="pS7-ri-mAY"/>
+                                </connections>
                             </segmentedControl>
+                            <scrollView clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="scaleToFill" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="eY9-yJ-8Di">
+                                <rect key="frame" x="46" y="431" width="300" height="380"/>
+                                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                                <subviews>
+                                    <view contentMode="scaleToFill" id="Kkb-li-kzc">
+                                        <rect key="frame" x="0.0" y="0.0" width="300" height="572"/>
+                                        <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                                        <subviews>
+                                            <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" fixedFrame="YES" image="Noodle1" translatesAutoresizingMaskIntoConstraints="NO" id="Cj9-Tw-7dF">
+                                                <rect key="frame" x="34" y="28" width="240" height="128"/>
+                                                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                                            </imageView>
+                                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" fixedFrame="YES" text="Label" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="8bc-jA-65L">
+                                                <rect key="frame" x="133" y="166" width="42" height="21"/>
+                                                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                                                <fontDescription key="fontDescription" type="system" pointSize="17"/>
+                                                <nil key="textColor"/>
+                                                <nil key="highlightedColor"/>
+                                            </label>
+                                            <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" fixedFrame="YES" image="Noodle2" translatesAutoresizingMaskIntoConstraints="NO" id="0IR-HQ-bN1">
+                                                <rect key="frame" x="30" y="212" width="240" height="128"/>
+                                                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                                            </imageView>
+                                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" fixedFrame="YES" text="Label" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="LyH-rp-k7y">
+                                                <rect key="frame" x="129" y="350" width="42" height="21"/>
+                                                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                                                <fontDescription key="fontDescription" type="system" pointSize="17"/>
+                                                <nil key="textColor"/>
+                                                <nil key="highlightedColor"/>
+                                            </label>
+                                            <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" fixedFrame="YES" image="Noodle3" translatesAutoresizingMaskIntoConstraints="NO" id="ZjA-FQ-NCg">
+                                                <rect key="frame" x="34" y="388" width="240" height="128"/>
+                                                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                                            </imageView>
+                                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" fixedFrame="YES" text="Label" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="dfu-vw-aLj">
+                                                <rect key="frame" x="133" y="526" width="42" height="21"/>
+                                                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                                                <fontDescription key="fontDescription" type="system" pointSize="17"/>
+                                                <nil key="textColor"/>
+                                                <nil key="highlightedColor"/>
+                                            </label>
+                                        </subviews>
+                                        <viewLayoutGuide key="safeArea" id="dN5-zJ-y0P"/>
+                                        <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                                    </view>
+                                </subviews>
+                                <viewLayoutGuide key="contentLayoutGuide" id="Ejv-Rh-d1A"/>
+                                <viewLayoutGuide key="frameLayoutGuide" id="ujH-Uw-CTl"/>
+                                <userDefinedRuntimeAttributes>
+                                    <userDefinedRuntimeAttribute type="size" keyPath="contentSize">
+                                        <size key="value" width="0.0" height="572"/>
+                                    </userDefinedRuntimeAttribute>
+                                </userDefinedRuntimeAttributes>
+                            </scrollView>
                         </subviews>
                         <viewLayoutGuide key="safeArea" id="6Tk-OE-BBY"/>
                         <color key="backgroundColor" systemColor="systemBackgroundColor"/>
@@ -145,6 +203,13 @@
                         <outlet property="HomePageImageControl" destination="D68-U9-L4g" id="Hps-zW-yjo"/>
                         <outlet property="HomePageLabel" destination="jLa-IN-uWz" id="4sf-hO-0Hz"/>
                         <outlet property="LeftArrowButton" destination="JjW-Os-nbG" id="WdI-Wj-N1E"/>
+                        <outlet property="MenuImage1" destination="Cj9-Tw-7dF" id="jty-Ix-Qb6"/>
+                        <outlet property="MenuImage2" destination="0IR-HQ-bN1" id="E1f-P6-r7z"/>
+                        <outlet property="MenuImage3" destination="ZjA-FQ-NCg" id="z3o-2Z-gOs"/>
+                        <outlet property="MenuLabel1" destination="8bc-jA-65L" id="fPu-cu-4QS"/>
+                        <outlet property="MenuLabel2" destination="LyH-rp-k7y" id="vWl-GT-TRK"/>
+                        <outlet property="MenuLabel3" destination="dfu-vw-aLj" id="zYS-Mc-iFJ"/>
+                        <outlet property="MenuSegmentedControl" destination="Pd1-4O-2Dd" id="HGM-1X-TpI"/>
                         <outlet property="RightArrowButton" destination="tnd-pC-uPc" id="bQy-E3-8y5"/>
                     </connections>
                 </viewController>
@@ -166,11 +231,14 @@
                     </connections>
                 </swipeGestureRecognizer>
             </objects>
-            <point key="canvasLocation" x="-1874" y="-330"/>
+            <point key="canvasLocation" x="-1415" y="-1544"/>
         </scene>
     </scenes>
     <resources>
         <image name="HomePageImage1" width="1536" height="1024"/>
+        <image name="Noodle1" width="3024" height="4032"/>
+        <image name="Noodle2" width="3024" height="4032"/>
+        <image name="Noodle3" width="3024" height="4032"/>
         <systemColor name="systemBackgroundColor">
             <color white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
         </systemColor>
