@@ -114,12 +114,15 @@ class ViewController: UIViewController {
         super.viewDidLoad()
 
         // Do any additional setup after loading the view.
-        //讓Button中文字的大小不會動態調整
-        LeftArrowButton.titleLabel?.adjustsFontSizeToFitWidth = false
-        LeftArrowButton.titleLabel?.adjustsFontForContentSizeCategory = false
-
-        RightArrowButton.titleLabel?.adjustsFontSizeToFitWidth = false
-        RightArrowButton.titleLabel?.adjustsFontForContentSizeCategory = false
+        //讓SegmentedControl在畫面一開始就停留在0
+        MenuSegmentedControl.selectedSegmentIndex = 0
+        
+        
+        let ProgressTime = UIPageControlTimerProgress(preferredDuration: 5)
+        HomePageImageControl.progress = ProgressTime
+        ProgressTime.resetsToInitialPageAfterEnd = true
+        ProgressTime.resumeTimer()
+        
     }
 
     func UpdateHomePageImage() {
